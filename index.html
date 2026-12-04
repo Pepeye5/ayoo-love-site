@@ -138,6 +138,12 @@
 
       .track-button:focus-visible { outline: 3px solid var(--rose); outline-offset: 2px; }
 
+      .album-link {
+        display: table;
+        margin: .15rem auto 0;
+        text-decoration: none;
+      }
+
       .music-player {
         display: flex;
         min-height: 170px;
@@ -534,14 +540,16 @@
               <span aria-hidden="true">♪</span>
               <span id="music-label">Play Ayoo’s playlist</span>
             </button>
-            <div class="music-picker" aria-label="Choose a favorite artist">
-              <button class="track-button is-active" type="button" data-track="0">Joji</button>
-              <button class="track-button" type="button" data-track="1">RAYE</button>
-              <button class="track-button" type="button" data-track="2">Sia</button>
-              <button class="track-button" type="button" data-track="3">Rihanna</button>
-              <button class="track-button" type="button" data-track="4">Fola</button>
-              <button class="track-button" type="button" data-track="5">Ayra Starr</button>
+            <div class="music-picker" aria-label="Choose a favorite song">
+              <button class="track-button is-active" type="button" data-track="0">Joji · Glimpse of Us</button>
+              <button class="track-button" type="button" data-track="1">Sia · Chandelier</button>
+              <button class="track-button" type="button" data-track="2">Ayra Starr · Amazing</button>
+              <button class="track-button" type="button" data-track="3">Dave &amp; Tems · Raindance</button>
+              <button class="track-button" type="button" data-track="4">Faouzia · UNETHICAL</button>
             </div>
+            <a class="track-button album-link" href="https://music.empi.re/catharsis" target="_blank" rel="noopener noreferrer">
+              FOLA · Catharsis album ↗
+            </a>
           </div>
         </div>
         <audio id="love-song" preload="metadata"></audio>
@@ -585,9 +593,11 @@
           <p class="section-copy">Some of Ayoo’s lovely little universe</p>
           <div class="thing-tags" aria-label="Ayoo's interests">
             <span class="thing-tag">Joji</span>
-            <span class="thing-tag">Raye</span>
             <span class="thing-tag">Sia</span>
-            <span class="thing-tag">Rihanna</span>
+            <span class="thing-tag">Ayra Starr</span>
+            <span class="thing-tag">Dave &amp; Tems</span>
+            <span class="thing-tag">FOLA</span>
+            <span class="thing-tag">Faouzia</span>
             <span class="thing-tag">books &amp; reading</span>
             <span class="thing-tag">holding hands</span>
             <span class="thing-tag">pink everything</span>
@@ -649,29 +659,24 @@
           src: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/53/c2/0c53c240-300a-5ddf-fc86-3a54e1b73a78/mzaf_13555682862214742934.plus.aac.p.m4a"
         },
         {
-          title: "Escapism.",
-          artist: "RAYE",
-          src: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/5a/89/135a893e-034b-1d11-71c8-a1e6f848d169/mzaf_12638001538529638232.plus.aac.p.m4a"
-        },
-        {
           title: "Chandelier",
           artist: "Sia",
           src: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/de/66/f0de661c-299a-b7ae-80d9-4f35f79875b1/mzaf_10598240417031133475.plus.aac.p.m4a"
         },
         {
-          title: "Diamonds",
-          artist: "Rihanna",
-          src: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/97/fb/2697fb36-8ef2-9d18-0a2e-6545947b4445/mzaf_9032202105098805603.plus.aac.p.m4a"
-        },
-        {
-          title: "alone",
-          artist: "FOLA",
-          src: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/57/f4/f757f408-af87-c09a-8719-0a13fbae7911/mzaf_18292937054764567383.plus.aac.p.m4a"
-        },
-        {
-          title: "Rush",
+          title: "Amazing",
           artist: "Ayra Starr",
-          src: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/0c/07/a00c0745-9162-1e7f-af70-b92f891a728e/mzaf_12267370392753596352.plus.aac.p.m4a"
+          src: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/68/ef/4468efa0-e9e5-a580-3bf2-d394d8a5cc1c/mzaf_6665835761832402704.plus.aac.p.m4a"
+        },
+        {
+          title: "Raindance",
+          artist: "Dave & Tems",
+          src: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/f4/71/d6f47137-43b6-8dce-4b2c-0827045c68ae/mzaf_15227156188895023873.plus.aac.p.m4a"
+        },
+        {
+          title: "UNETHICAL",
+          artist: "Faouzia",
+          src: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/1e/6a/ea1e6a4a-10fb-6cb9-ff1f-277417b14f62/mzaf_9942791211849297892.plus.aac.p.m4a"
         }
       ];
       let currentTrack = 0;
